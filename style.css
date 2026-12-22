@@ -307,11 +307,12 @@ section label {
 }
 
 section h2 {
-  color: white;
-  font-size: clamp(35px, 5vw, 53px);
-  font-weight: 700;
-  line-height: 1.2;
-  margin-bottom: 30px;
+    color: #F8FAFF;
+    font-size: clamp(35px, 5vw, 53px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 30px;
+
 }
 
 /* ABOUT */
