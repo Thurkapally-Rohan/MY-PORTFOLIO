@@ -52,10 +52,15 @@ section .container {
   z-index: 1;
 }
 
+
 .tint {
-  background:
-    radial-gradient(ellipse at 90% 10%, rgba(91,140,255,.08), transparent 40%),
-    #0c1324;
+    background: linear-gradient(
+        135deg,
+        #172746 0%,
+        #202D50 50%,
+        #25345B 100%
+    );
+
 }
 
 /* NAVBAR */
